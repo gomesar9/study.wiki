@@ -20,6 +20,8 @@
   - Django Framework [4]
   - Java [3]¹
   - Construção de APIs [3]
+
+- Front/Mobile:
   - React [3]¹
   - Flutter [3]¹
 
