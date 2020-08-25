@@ -23,3 +23,4 @@
   - Flutter [3]¹
 
 > ¹Desconheço as tecnologias
+> OBS: O Desenvolvimento está fortemente atrelado a cultura DevOps
