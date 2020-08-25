@@ -6,6 +6,7 @@
   - Docker [5]
   - Docker Compose [5]
   - Kubernetes [3]
+  - OpenShift [2]
   - CI/CD (Implementações do GitHub, Gitlab) [3]
 
 - Monitoria
