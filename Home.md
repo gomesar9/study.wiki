@@ -17,9 +17,9 @@
 - Desenvolvimento
   - Python [5]
   - Django Framework [4]
-  - Java [3] *
+  - Java [3]¹
   - Construção de APIs [3]
-  - React [3] *
-  - Flutter [3] *
+  - React [3]¹
+  - Flutter [3]¹
 
-> * Desconheço as tecnologias
+> ¹Desconheço as tecnologias
